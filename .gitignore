@@ -1,0 +1,9 @@
+mlflow.db
+mlruns/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+Xtrain.csv
+Xtest.csv
+ytrain.csv
+ytest.csv
